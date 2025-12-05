@@ -1,0 +1,79 @@
+<div class="bg-[#0A1A2F]">
+    <div class="w-full max-w-7xl mx-auto px-5 py-12">
+
+    <h2 class="text-3xl font-bold text-[#66B2FF] mb-10 tracking-wide text-center">
+      Doctors
+    </h2>
+
+    <div class="employee-directory grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 
+                gap-8 justify-items-center">
+
+      @for (emp of employees; track emp.empNo) {
+
+        <div class="employee-card bg-[#0D2B5E] text-white rounded-xl p-8 shadow-lg 
+                    transform transition hover:-translate-y-1 hover:shadow-2xl w-full max-w-sm">
+
+          <h3 class="text-2xl font-bold mb-2 text-[#66B2FF] text-center">
+            {{ emp.fullName }}
+          </h3>
+
+          <p class="text-base mb-1">Employee No: {{ emp.empNo }}</p>
+          <p class="text-base mb-1">Email: {{ emp.email }}</p>
+          <p class="text-base mb-1">Gender: {{ emp.gender }}</p>
+
+          <p class="text-base mb-1">
+            Status:
+            <span class="@if(emp.status === 'Full-time') bg-[#66FF99] @else bg-[#FFA500] @endif 
+                          text-[#0A1A2F] px-2 py-1 rounded font-bold">
+              {{ emp.status }}
+            </span>
+          </p>
+
+          <p class="text-base">
+            Salary:
+            <strong class="@if(emp.salary > 40000) text-[#66B2FF] @else text-[#FFB266] @endif font-bold">
+              ₱{{ emp.salary }}
+            </strong>
+          </p>
+
+        </div>
+      }
+    </div>
+  </div>
+</div>
+
+
+<section class="bg-white py-16 border-t border-gray-200">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold text-[#0A1A2F] mb-10 tracking-wide">Employee Overview</h2>
+
+    <!-- Stats Section -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-16">
+
+      <div class="p-8 bg-[#0A1A2F] text-white rounded-xl shadow-lg hover:scale-[1.02] transition">
+        <h3 class="text-4xl font-bold text-[#66B2FF] mb-2">4</h3>
+        <p class="text-lg">Total Employees</p>
+      </div>
+
+      <div class="p-8 bg-[#0A1A2F] text-white rounded-xl shadow-lg hover:scale-[1.02] transition">
+        <h3 class="text-4xl font-bold text-[#66FF99] mb-2">4</h3>
+        <p class="text-lg">Full-Time Staff</p>
+      </div>
+
+      <div class="p-8 bg-[#0A1A2F] text-white rounded-xl shadow-lg hover:scale-[1.02] transition">
+        <h3 class="text-4xl font-bold text-[#FFB266] mb-2">0</h3>
+        <p class="text-lg">Part-Time Staff</p>
+      </div>
+
+    </div>
+
+    <!-- About the Team -->
+    <div class="max-w-3xl mx-auto text-center">
+      <h3 class="text-2xl font-semibold text-[#0A1A2F] mb-4">Our Team Culture</h3>
+      <p class="text-gray-700 text-lg leading-relaxed">
+        We value teamwork, growth, and commitment. Our employees work together to create an environment
+        where everyone can succeed, learn, and deliver quality service to our clients and customers.
+      </p>
+    </div>
+  </div>
+</section>

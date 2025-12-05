@@ -1,0 +1,22 @@
+
+.hero-about {
+  background: 
+    linear-gradient(rgba(10, 26, 47, 0.7), rgba(21, 58, 102, 0.7)),
+    url('https://scontent.fcrk1-4.fna.fbcdn.net/v/t39.30808-6/474533547_578051695200184_2660506495813113217_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeG9OgwpfyFNd2L4BDfT53Zx1o5VkvO7tOzWjlWS87u07As4y9-tk1LP7BVjHpmH_Gvq3aFtt8Uu3NBK6s-U4HEx&_nc_ohc=kFsr7cp2k84Q7kNvwHnsTk5&_nc_oc=Adm3dQLgOOut3DLKkRYHrG_vx5jMiQmk3HPtXlql9aI7jaYGf0sDIG05reOke4PBGS0&_nc_zt=23&_nc_ht=scontent.fcrk1-4.fna&_nc_gid=bbMrZ4qjRlxPsCbzjCXlKw&oh=00_AfltLIWLftfGxlb7elVcD9wEBsWc_iEaVsXk9xYcpyOUXg&oe=69362B6E') no-repeat center center;
+  background-size: cover;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-about h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-about p {
+  font-size: 1.5rem;
+}
